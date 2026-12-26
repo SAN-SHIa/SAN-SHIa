@@ -1,8 +1,12 @@
 # Hi, I'm Lei Yang 👋
 
-M.S. student @ BUAA 26' | Prev research intern @ ByteDance
+M.S. Student @ Beihang University | Former Research Intern @ ByteDance
 
-**Interests**
-- LLM Agents | Representation Learning | Data Synthesis
+My interests lie at the intersection of **LLM Agents and AI Systems**, with a focus on building capable, reliable, and efficient intelligent agents.
 
- Contact me at ythirty@buaa.edu.cn
+**Research & Engineering Interests**
+- LLM Agents · Coding Agents · Agent Evaluation
+- Complex RL Environments · Post-training Data Synthesis 
+- AI Infrastructure · LLM Inference Systems
+
+**Contact:** ythirty@buaa.edu.cn
